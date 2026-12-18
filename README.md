@@ -21,7 +21,7 @@ A small data-cleaning and housing-comparison project for Karachi property listin
 ├── requirements.txt
 ├── submission_assignment2.txt
 ├── data/
-│   ├── raw/                 # Original instructor data; do not edit
+│   ├── raw/                 # Original data; do not edit
 │   └── cleaned/             # Generated SQLite database and quality report
 └── tests/
     └── test_housing.py
