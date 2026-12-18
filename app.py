@@ -33,7 +33,7 @@ RAW_DIR = BASE_DIR / "data" / "raw"
 DB_PATH = BASE_DIR / "data" / "cleaned" / "karachi_housing.db"
 
 st.set_page_config(page_title="Karachi Housing Finder (Take-Home)", layout="wide")
-st.title("Karachi Housing Finder — Week 2 Take-Home Exercise")
+st.title("Karachi Housing Finder")
 st.caption(
     "Scenario: Clean 23 messy Karachi property listings into SQLite (20 clean homes), "
     "match homes by Bedrooms + Sq Ft + Budget, and build 3 honest charts with 'How to read' captions."
